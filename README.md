@@ -2,7 +2,7 @@
 World's Dumbest Ai
 
 
-You need to download as a zip file, then unzip both microfilm.zip and student_tokenizer.zip. cd to the folder in terminal and run "python chat.py" or "python3 chat.py"
+You need to download as a zip file, then unzip both microllm.zip and student_tokenizer.zip. cd to the folder in terminal and run "python chat.py" or "python3 chat.py"
 
 THIS IS NOT A SMART AI
 
